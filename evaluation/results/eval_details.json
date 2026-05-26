@@ -1,0 +1,1699 @@
+[
+  {
+    "question": "When can the State classify people differently without violating equality law?",
+    "category": "constitutional_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "When can the State classify people differently without violating equality law?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "Different treatment is permitted only as reasonable classification based on an intelligible differentia that has a rational nexus with the objective of the law.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.05,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5725,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "When can the State classify people differently without violating equality law?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "Different treatment is permitted only as reasonable classification based on an intelligible differentia that has a rational nexus with the objective of the law.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.05,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5725,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why is arbitrariness treated as a problem under Article 14?",
+    "category": "constitutional_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why is arbitrariness treated as a problem under Article 14?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "Arbitrariness is inconsistent with equality because Article 14 rejects capricious or unreasoned State action.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.3243,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6959,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why is arbitrariness treated as a problem under Article 14?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "Arbitrariness is inconsistent with equality because Article 14 rejects capricious or unreasoned State action.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.3243,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6959,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "What two things must a valid Article 14 classification show?",
+    "category": "constitutional_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What two things must a valid Article 14 classification show?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "A valid classification must show an intelligible differentia and a rational nexus with the law's objective.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.0541,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5743,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What two things must a valid Article 14 classification show?",
+      "answer": "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article14_classification.txt]",
+      "reference": "A valid classification must show an intelligible differentia and a rational nexus with the law's objective.",
+      "cited_sources": [
+        "article14_classification.txt"
+      ],
+      "reference_sources": [
+        "article14_classification.txt"
+      ],
+      "answer_overlap_f1": 0.0541,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5743,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Are speech rights unrestricted if the government dislikes criticism?",
+    "category": "constitutional_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Are speech rights unrestricted if the government dislikes criticism?",
+      "answer": "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt] Freedom of speech and expression under Article 19(1)(a) is a foundational right, but it is not absolute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "No. Speech is protected, but restrictions are valid only if they fit a recognized Article 19(2) ground and remain reasonable and proportionate.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.2564,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6654,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Are speech rights unrestricted if the government dislikes criticism?",
+      "answer": "Freedom of speech and expression under Article 19(1)(a) is a foundational right, but it is not absolute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "No. Speech is protected, but restrictions are valid only if they fit a recognized Article 19(2) ground and remain reasonable and proportionate.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.1951,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6378,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What kind of connection must exist between a speech restriction and public order?",
+    "category": "constitutional_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "What kind of connection must exist between a speech restriction and public order?",
+      "answer": "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "The restriction should have a proximate connection with the protected Article 19(2) ground and still be proportionate.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.2041,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6418,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "What kind of connection must exist between a speech restriction and public order?",
+      "answer": "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "The restriction should have a proximate connection with the protected Article 19(2) ground and still be proportionate.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.2041,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6418,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What does Article 19(2) do to speech rights?",
+    "category": "constitutional_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What does Article 19(2) do to speech rights?",
+      "answer": "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt] Freedom of speech and expression under Article 19(1)(a) is a foundational right, but it is not absolute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "It allows only those reasonable restrictions that fall within recognized constitutional grounds such as public order or defamation.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.2432,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6594,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What does Article 19(2) do to speech rights?",
+      "answer": "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt] Freedom of speech and expression under Article 19(1)(a) is a foundational right, but it is not absolute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article19_speech.txt]",
+      "reference": "It allows only those reasonable restrictions that fall within recognized constitutional grounds such as public order or defamation.",
+      "cited_sources": [
+        "article19_speech.txt"
+      ],
+      "reference_sources": [
+        "article19_speech.txt"
+      ],
+      "answer_overlap_f1": 0.2432,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6594,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "What test should be applied when surveillance intrudes on privacy?",
+    "category": "constitutional_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "What test should be applied when surveillance intrudes on privacy?",
+      "answer": "Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt] Privacy also protects dignity, autonomy, and control over personal information. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "The measure should be backed by law, pursue a legitimate State aim, satisfy proportionality, and carry procedural safeguards against abuse.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.3103,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6896,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "What test should be applied when surveillance intrudes on privacy?",
+      "answer": "Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt] Privacy also protects dignity, autonomy, and control over personal information. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "The measure should be backed by law, pursue a legitimate State aim, satisfy proportionality, and carry procedural safeguards against abuse.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.3103,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6896,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What values does privacy protect besides secrecy?",
+    "category": "constitutional_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What values does privacy protect besides secrecy?",
+      "answer": "Privacy also protects dignity, autonomy, and control over personal information. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt] Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "Privacy also protects dignity, autonomy, and control over personal information as part of life and personal liberty.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.3214,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6946,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What values does privacy protect besides secrecy?",
+      "answer": "Privacy also protects dignity, autonomy, and control over personal information. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "Privacy also protects dignity, autonomy, and control over personal information as part of life and personal liberty.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.5455,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7955,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why must privacy restrictions include safeguards?",
+    "category": "constitutional_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why must privacy restrictions include safeguards?",
+      "answer": "Privacy also protects dignity, autonomy, and control over personal information. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt] Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "Safeguards are needed to reduce abuse and ensure the intrusion remains proportionate and legally controlled.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why must privacy restrictions include safeguards?",
+      "answer": "I could not find a reliable answer for this query after multiple attempts.",
+      "reference": "Safeguards are needed to reduce abuse and ensure the intrusion remains proportionate and legally controlled.",
+      "cited_sources": [
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_privacy.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 1.0,
+      "composite": 0.5,
+      "retry_count": 3.0,
+      "final_status": "low_confidence",
+      "category": "constitutional_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What principle guides bail in non-bailable offences?",
+    "category": "criminal_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What principle guides bail in non-bailable offences?",
+      "answer": "In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Courts consider the seriousness of the accusation, the risk of tampering with evidence, the chance of absconding, and the broader interests of justice.",
+      "cited_sources": [
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.5789,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.8105,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What principle guides bail in non-bailable offences?",
+      "answer": "In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Courts consider the seriousness of the accusation, the risk of tampering with evidence, the chance of absconding, and the broader interests of justice.",
+      "cited_sources": [
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.5789,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.8105,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "How is Article 21 linked to bail decisions?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "How is Article 21 linked to bail decisions?",
+      "answer": "In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt] Indian courts repeatedly link bail decisions to fairness, proportionality, and the need to avoid unnecessary pre-trial detention. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Courts connect bail to fairness, proportionality, and avoiding unnecessary pre-trial detention as part of personal liberty.",
+      "cited_sources": [
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.25,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6625,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "How is Article 21 linked to bail decisions?",
+      "answer": "Indian courts repeatedly link bail decisions to fairness, proportionality, and the need to avoid unnecessary pre-trial detention. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Courts connect bail to fairness, proportionality, and avoiding unnecessary pre-trial detention as part of personal liberty.",
+      "cited_sources": [
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.4211,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7395,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What factors matter when the court considers pre-arrest protection?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "What factors matter when the court considers pre-arrest protection?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt]",
+      "reference": "Anticipatory bail depends on the gravity of the accusation, the applicant's conduct, the flight risk, witness influence, and whether custodial interrogation is really necessary.",
+      "cited_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.1364,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6114,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "What factors matter when the court considers pre-arrest protection?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt]",
+      "reference": "Anticipatory bail depends on the gravity of the accusation, the applicant's conduct, the flight risk, witness influence, and whether custodial interrogation is really necessary.",
+      "cited_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.1364,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6114,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "How is anticipatory bail usually balanced against investigation needs?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "How is anticipatory bail usually balanced against investigation needs?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt] In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "It protects liberty before arrest but is discretionary and usually comes with conditions to secure cooperation with the investigation.",
+      "cited_sources": [
+        "anticipatory_bail.txt",
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.0615,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.4777,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "How is anticipatory bail usually balanced against investigation needs?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt]",
+      "reference": "It protects liberty before arrest but is discretionary and usually comes with conditions to secure cooperation with the investigation.",
+      "cited_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.1026,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5962,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why is anticipatory bail described as pre-arrest protection?",
+    "category": "criminal_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why is anticipatory bail described as pre-arrest protection?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt]",
+      "reference": "Because it is designed to protect personal liberty before arrest when accusation of a non-bailable offence makes arrest likely.",
+      "cited_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.439,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7476,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why is anticipatory bail described as pre-arrest protection?",
+      "answer": "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\anticipatory_bail.txt]",
+      "reference": "Because it is designed to protect personal liberty before arrest when accusation of a non-bailable offence makes arrest likely.",
+      "cited_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "reference_sources": [
+        "anticipatory_bail.txt"
+      ],
+      "answer_overlap_f1": 0.439,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7476,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Can police simply refuse to record a cognizable complaint at the desk?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Can police simply refuse to record a cognizable complaint at the desk?",
+      "answer": "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt]",
+      "reference": "No. Information disclosing a cognizable offence should ordinarily be reduced to writing and registered as an FIR under Section 154.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.5,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.775,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Can police simply refuse to record a cognizable complaint at the desk?",
+      "answer": "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt]",
+      "reference": "No. Information disclosing a cognizable offence should ordinarily be reduced to writing and registered as an FIR under Section 154.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.5,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.775,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What is the core rule when police receive information about a cognizable offence?",
+    "category": "criminal_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What is the core rule when police receive information about a cognizable offence?",
+      "answer": "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt] The rule of audi alteram partem requires that a person likely to be adversely affected should receive notice of the case against them and a fair opportunity to respond. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "The information should ordinarily be written down and registered as an FIR rather than being informally ignored.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt",
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.1127,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5007,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What is the core rule when police receive information about a cognizable offence?",
+      "answer": "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt] The rule of audi alteram partem requires that a person likely to be adversely affected should receive notice of the case against them and a fair opportunity to respond. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "The information should ordinarily be written down and registered as an FIR rather than being informally ignored.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt",
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.1127,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5007,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why is an FIR still legally relevant even though it is not substantive evidence?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why is an FIR still legally relevant even though it is not substantive evidence?",
+      "answer": "A First Information Report is not substantive evidence by itself, but it is relevant for setting the criminal law in motion and for corroboration or contradiction in appropriate circumstances. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt]",
+      "reference": "It remains relevant because it sets the criminal law in motion and may be used for corroboration or contradiction in the proper context.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.2927,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6817,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why is an FIR still legally relevant even though it is not substantive evidence?",
+      "answer": "A First Information Report is not substantive evidence by itself, but it is relevant for setting the criminal law in motion and for corroboration or contradiction in appropriate circumstances. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\criminal_procedure_fir.txt]",
+      "reference": "It remains relevant because it sets the criminal law in motion and may be used for corroboration or contradiction in the proper context.",
+      "cited_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "reference_sources": [
+        "criminal_procedure_fir.txt"
+      ],
+      "answer_overlap_f1": 0.2927,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6817,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why are arrest memos and family intimation important in custody cases?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why are arrest memos and family intimation important in custody cases?",
+      "answer": "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt] D K Basu style arrest safeguards emphasize transparency and accountability in custody. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "They create transparency, reduce custodial abuse, and ensure deprivation of liberty is fair and reviewable.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0312,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.564,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why are arrest memos and family intimation important in custody cases?",
+      "answer": "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "They create transparency, reduce custodial abuse, and ensure deprivation of liberty is fair and reviewable.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What are the main D K Basu style arrest safeguards?",
+    "category": "criminal_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What are the main D K Basu style arrest safeguards?",
+      "answer": "D K Basu style arrest safeguards emphasize transparency and accountability in custody. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "The officers should identify themselves, prepare an arrest memo, inform a friend or relative, record the place of detention, and allow medical examination at appropriate stages.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0513,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5731,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What are the main D K Basu style arrest safeguards?",
+      "answer": "D K Basu style arrest safeguards emphasize transparency and accountability in custody. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "The officers should identify themselves, prepare an arrest memo, inform a friend or relative, record the place of detention, and allow medical examination at appropriate stages.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0513,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5731,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why is medical examination part of arrest safeguards?",
+    "category": "criminal_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why is medical examination part of arrest safeguards?",
+      "answer": "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt] D K Basu style arrest safeguards emphasize transparency and accountability in custody. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "It helps document the detainee's condition and supports accountability against custodial abuse.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0317,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5643,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why is medical examination part of arrest safeguards?",
+      "answer": "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\dk_basu_arrest_safeguards.txt]",
+      "reference": "It helps document the detainee's condition and supports accountability against custodial abuse.",
+      "cited_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "reference_sources": [
+        "dk_basu_arrest_safeguards.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "criminal_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What does 'hear the other side' require before blacklisting someone?",
+    "category": "administrative_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "What does 'hear the other side' require before blacklisting someone?",
+      "answer": "Before punitive administrative action such as blacklisting, cancellation, or debarment, the affected party should ordinarily know the allegations and be allowed to make a representation. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt] Procedural fairness does not always demand a full trial, but it does require a meaningful opportunity of hearing. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "The affected party should receive notice of the allegations and a meaningful opportunity to respond before adverse action such as blacklisting.",
+      "cited_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.2985,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6843,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "What does 'hear the other side' require before blacklisting someone?",
+      "answer": "Before punitive administrative action such as blacklisting, cancellation, or debarment, the affected party should ordinarily know the allegations and be allowed to make a representation. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "The affected party should receive notice of the allegations and a meaningful opportunity to respond before adverse action such as blacklisting.",
+      "cited_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.381,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7215,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Does procedural fairness always require a full trial?",
+    "category": "administrative_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Does procedural fairness always require a full trial?",
+      "answer": "Procedural fairness does not always demand a full trial, but it does require a meaningful opportunity of hearing. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "No. It does not always require a full trial, but it does require notice and a meaningful opportunity of hearing.",
+      "cited_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.5641,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.8038,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Does procedural fairness always require a full trial?",
+      "answer": "Procedural fairness does not always demand a full trial, but it does require a meaningful opportunity of hearing. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt]",
+      "reference": "No. It does not always require a full trial, but it does require notice and a meaningful opportunity of hearing.",
+      "cited_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.5641,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.8038,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why is notice important in natural justice?",
+    "category": "administrative_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why is notice important in natural justice?",
+      "answer": "The rule of audi alteram partem requires that a person likely to be adversely affected should receive notice of the case against them and a fair opportunity to respond. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\natural_justice_hearing.txt] In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Notice matters because the affected party must know the allegations before having a fair chance to respond.",
+      "cited_sources": [
+        "article21_bail.txt",
+        "natural_justice_hearing.txt"
+      ],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.1176,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5029,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why is notice important in natural justice?",
+      "answer": "I could not find a reliable answer for this query after multiple attempts.",
+      "reference": "Notice matters because the affected party must know the allegations before having a fair chance to respond.",
+      "cited_sources": [],
+      "reference_sources": [
+        "natural_justice_hearing.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 1.0,
+      "composite": 0.15,
+      "retry_count": 3.0,
+      "final_status": "low_confidence",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why can't someone be a judge in their own cause?",
+    "category": "administrative_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why can't someone be a judge in their own cause?",
+      "answer": "The nemo judex principle means that no person should be a judge in their own cause. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "Because decision-makers must be impartial and free from bias, personal interest, or conflict of interest.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why can't someone be a judge in their own cause?",
+      "answer": "The nemo judex principle means that no person should be a judge in their own cause. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "Because decision-makers must be impartial and free from bias, personal interest, or conflict of interest.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "What problem does the nemo judex rule address?",
+    "category": "administrative_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "What problem does the nemo judex rule address?",
+      "answer": "The nemo judex principle means that no person should be a judge in their own cause. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "It addresses real likelihood of bias or conflict of interest and protects public confidence in adjudication.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "What problem does the nemo judex rule address?",
+      "answer": "The nemo judex principle means that no person should be a judge in their own cause. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "It addresses real likelihood of bias or conflict of interest and protects public confidence in adjudication.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.0,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.55,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why does public confidence matter in bias rules?",
+    "category": "administrative_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why does public confidence matter in bias rules?",
+      "answer": "A decision-maker must be impartial and free from real likelihood of bias, personal interest, or conflict of interest. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt] If the process appears tainted by bias, recusal or invalidation of the decision may be justified. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "Because adjudication must not only be fair but also appear impartial to those affected by the decision.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.1404,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6132,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why does public confidence matter in bias rules?",
+      "answer": "If the process appears tainted by bias, recusal or invalidation of the decision may be justified. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt] The rule protects public confidence in adjudication as much as it protects the individual party. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\nemo_judex_bias.txt]",
+      "reference": "Because adjudication must not only be fair but also appear impartial to those affected by the decision.",
+      "cited_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "reference_sources": [
+        "nemo_judex_bias.txt"
+      ],
+      "answer_overlap_f1": 0.1111,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "administrative_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "How should courts read business contracts when wording is disputed?",
+    "category": "contract_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "How should courts read business contracts when wording is disputed?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt] Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "They generally begin with the plain meaning of the contract, read the document as a whole, and interpret it in light of commercial purpose and business efficacy.",
+      "cited_sources": [
+        "contract_interpretation.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.0833,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5875,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "How should courts read business contracts when wording is disputed?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt] Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "They generally begin with the plain meaning of the contract, read the document as a whole, and interpret it in light of commercial purpose and business efficacy.",
+      "cited_sources": [
+        "contract_interpretation.txt",
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.0779,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.4851,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "When may commercial purpose matter in contract interpretation?",
+    "category": "contract_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "When may commercial purpose matter in contract interpretation?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt] Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "Commercial purpose matters when it helps explain how the language should work in context without rewriting the bargain.",
+      "cited_sources": [
+        "contract_interpretation.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.087,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5892,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "When may commercial purpose matter in contract interpretation?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "Commercial purpose matters when it helps explain how the language should work in context without rewriting the bargain.",
+      "cited_sources": [
+        "contract_interpretation.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.0976,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5939,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why should a contract not be read clause by clause in isolation?",
+    "category": "contract_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why should a contract not be read clause by clause in isolation?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt] Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "Because the agreement should be read as a whole so that the interpretation remains commercially coherent and does not make clauses redundant.",
+      "cited_sources": [
+        "contract_interpretation.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.1667,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.625,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why should a contract not be read clause by clause in isolation?",
+      "answer": "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt] Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "Because the agreement should be read as a whole so that the interpretation remains commercially coherent and does not make clauses redundant.",
+      "cited_sources": [
+        "contract_interpretation.txt"
+      ],
+      "reference_sources": [
+        "contract_interpretation.txt"
+      ],
+      "answer_overlap_f1": 0.1667,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.625,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "When may a court choose damages instead of forcing performance of the contract?",
+    "category": "contract_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "When may a court choose damages instead of forcing performance of the contract?",
+      "answer": "Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt] Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\contract_interpretation.txt]",
+      "reference": "A court may refuse specific performance when damages are an adequate substitute, enforcement would be inequitable, or supervision would be impractical.",
+      "cited_sources": [
+        "contract_interpretation.txt",
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.2667,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.57,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "When may a court choose damages instead of forcing performance of the contract?",
+      "answer": "Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "A court may refuse specific performance when damages are an adequate substitute, enforcement would be inequitable, or supervision would be impractical.",
+      "cited_sources": [
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.4255,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7415,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What must a claimant usually show to seek specific performance?",
+    "category": "contract_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What must a claimant usually show to seek specific performance?",
+      "answer": "Specific performance is an equitable remedy that compels performance of a contractual obligation when damages are not an adequate substitute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt] Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "The claimant usually needs to show readiness and willingness to perform their own obligations.",
+      "cited_sources": [
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.0303,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5636,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What must a claimant usually show to seek specific performance?",
+      "answer": "Specific performance is an equitable remedy that compels performance of a contractual obligation when damages are not an adequate substitute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "The claimant usually needs to show readiness and willingness to perform their own obligations.",
+      "cited_sources": [
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.0606,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5773,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why is specific performance treated as discretionary relief?",
+    "category": "contract_law",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why is specific performance treated as discretionary relief?",
+      "answer": "Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt] Specific performance is an equitable remedy that compels performance of a contractual obligation when damages are not an adequate substitute. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "Because a court may decline it when enforcement would be inequitable or impractical even if breach is otherwise shown.",
+      "cited_sources": [
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.2319,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.6544,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why is specific performance treated as discretionary relief?",
+      "answer": "Even where a breach is proved, the court may refuse specific performance if the contract is inequitable to enforce, supervision would be impractical, or monetary compensation would provide sufficient relief. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\specific_performance.txt]",
+      "reference": "Because a court may decline it when enforcement would be inequitable or impractical even if breach is otherwise shown.",
+      "cited_sources": [
+        "specific_performance.txt"
+      ],
+      "reference_sources": [
+        "specific_performance.txt"
+      ],
+      "answer_overlap_f1": 0.3478,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7065,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "contract_law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "What three things guide a court on interim injunction?",
+    "category": "civil_procedure",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What three things guide a court on interim injunction?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "The court looks for a prima facie case, balance of convenience, and irreparable harm.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.35,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7075,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What three things guide a court on interim injunction?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "The court looks for a prima facie case, balance of convenience, and irreparable harm.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.35,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7075,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "Why do courts grant temporary injunctions before deciding the full merits?",
+    "category": "civil_procedure",
+    "difficulty": "medium",
+    "baseline": {
+      "question": "Why do courts grant temporary injunctions before deciding the full merits?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "They do so to preserve the subject matter and prevent harm that later damages may not adequately repair.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.0444,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.57,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "medium"
+    },
+    "agentic": {
+      "question": "Why do courts grant temporary injunctions before deciding the full merits?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "They do so to preserve the subject matter and prevent harm that later damages may not adequately repair.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.0444,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.57,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question": "Why doesn't an injunction hearing finally decide the dispute?",
+    "category": "civil_procedure",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "Why doesn't an injunction hearing finally decide the dispute?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "Because the court is only deciding whether interim protection is needed, not issuing a final merits determination.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.0455,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5705,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "Why doesn't an injunction hearing finally decide the dispute?",
+      "answer": "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\temporary_injunction.txt]",
+      "reference": "Because the court is only deciding whether interim protection is needed, not issuing a final merits determination.",
+      "cited_sources": [
+        "temporary_injunction.txt"
+      ],
+      "reference_sources": [
+        "temporary_injunction.txt"
+      ],
+      "answer_overlap_f1": 0.0455,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5705,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "civil_procedure",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question": "What does Article 21 protect in the constitutional sense?",
+    "category": "constitutional_law",
+    "difficulty": "easy",
+    "baseline": {
+      "question": "What does Article 21 protect in the constitutional sense?",
+      "answer": "Article 21 of the Constitution of India protects life and personal liberty except according to procedure established by law. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt] The right to privacy is treated as part of life and personal liberty under Article 21. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_privacy.txt]",
+      "reference": "Article 21 protects life and personal liberty and requires fair, just, and reasonable procedure established by law.",
+      "cited_sources": [
+        "article21_bail.txt",
+        "article21_privacy.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.3103,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.5896,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    },
+    "agentic": {
+      "question": "What does Article 21 protect in the constitutional sense?",
+      "answer": "Article 21 of the Constitution of India protects life and personal liberty except according to procedure established by law. [D:\\Agenetic RAG with Self Correction\\agentic-rag\\data\\corpus\\article21_bail.txt]",
+      "reference": "Article 21 protects life and personal liberty and requires fair, just, and reasonable procedure established by law.",
+      "cited_sources": [
+        "article21_bail.txt"
+      ],
+      "reference_sources": [
+        "article21_bail.txt"
+      ],
+      "answer_overlap_f1": 0.4865,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "retrieval_recall": 1.0,
+      "low_confidence": 0.0,
+      "composite": 0.7689,
+      "retry_count": 0.0,
+      "final_status": "success",
+      "category": "constitutional_law",
+      "difficulty": "easy"
+    }
+  }
+]

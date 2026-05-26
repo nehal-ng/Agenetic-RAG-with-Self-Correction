@@ -1,0 +1,8 @@
+.venv
+frontend/node_modules
+frontend/dist
+.pytest_cache
+.coverage
+__pycache__
+*.pyc
+evaluation/results/eval_report.md

@@ -1,0 +1,373 @@
+[
+  {
+    "question": "When can the State classify people differently without violating equality law?",
+    "ground_truth": "Different treatment is permitted only as reasonable classification based on an intelligible differentia that has a rational nexus with the objective of the law.",
+    "reference_contexts": [
+      "Article 14 forbids arbitrary state action and requires equal treatment of persons who are similarly situated. Reasonable classification is permitted, but the classification must rest on an intelligible differentia and that differentia must have a rational nexus with the objective of the law."
+    ],
+    "reference_sources": ["article14_classification.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is arbitrariness treated as a problem under Article 14?",
+    "ground_truth": "Arbitrariness is inconsistent with equality because Article 14 rejects capricious or unreasoned State action.",
+    "reference_contexts": [
+      "A classification that is capricious, overbroad, or disconnected from the legislative purpose can fail Article 14 review because arbitrariness is antithetical to equality."
+    ],
+    "reference_sources": ["article14_classification.txt"],
+    "category": "constitutional_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What two things must a valid Article 14 classification show?",
+    "ground_truth": "A valid classification must show an intelligible differentia and a rational nexus with the law's objective.",
+    "reference_contexts": [
+      "Reasonable classification is permitted, but the classification must rest on an intelligible differentia and that differentia must have a rational nexus with the objective of the law."
+    ],
+    "reference_sources": ["article14_classification.txt"],
+    "category": "constitutional_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Are speech rights unrestricted if the government dislikes criticism?",
+    "ground_truth": "No. Speech is protected, but restrictions are valid only if they fit a recognized Article 19(2) ground and remain reasonable and proportionate.",
+    "reference_contexts": [
+      "Freedom of speech and expression under Article 19(1)(a) is a foundational right, but it is not absolute. The State may impose reasonable restrictions only on the grounds recognized in Article 19(2)."
+    ],
+    "reference_sources": ["article19_speech.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What kind of connection must exist between a speech restriction and public order?",
+    "ground_truth": "The restriction should have a proximate connection with the protected Article 19(2) ground and still be proportionate.",
+    "reference_contexts": [
+      "The restriction must be proportionate and have a proximate connection with the protected ground."
+    ],
+    "reference_sources": ["article19_speech.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does Article 19(2) do to speech rights?",
+    "ground_truth": "It allows only those reasonable restrictions that fall within recognized constitutional grounds such as public order or defamation.",
+    "reference_contexts": [
+      "The State may impose reasonable restrictions only on the grounds recognized in Article 19(2), such as sovereignty and integrity of India, security of the State, public order, decency, morality, contempt of court, defamation, and incitement to an offence."
+    ],
+    "reference_sources": ["article19_speech.txt"],
+    "category": "constitutional_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What test should be applied when surveillance intrudes on privacy?",
+    "ground_truth": "The measure should be backed by law, pursue a legitimate State aim, satisfy proportionality, and carry procedural safeguards against abuse.",
+    "reference_contexts": [
+      "Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. That means the measure should be necessary, suitable to the objective, and accompanied by procedural safeguards against abuse."
+    ],
+    "reference_sources": ["article21_privacy.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What values does privacy protect besides secrecy?",
+    "ground_truth": "Privacy also protects dignity, autonomy, and control over personal information as part of life and personal liberty.",
+    "reference_contexts": [
+      "Privacy also protects dignity, autonomy, and control over personal information."
+    ],
+    "reference_sources": ["article21_privacy.txt"],
+    "category": "constitutional_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why must privacy restrictions include safeguards?",
+    "ground_truth": "Safeguards are needed to reduce abuse and ensure the intrusion remains proportionate and legally controlled.",
+    "reference_contexts": [
+      "Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality. That means the measure should be necessary, suitable to the objective, and accompanied by procedural safeguards against abuse."
+    ],
+    "reference_sources": ["article21_privacy.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What principle guides bail in non-bailable offences?",
+    "ground_truth": "Courts consider the seriousness of the accusation, the risk of tampering with evidence, the chance of absconding, and the broader interests of justice.",
+    "reference_contexts": [
+      "In non-bailable offences, courts consider the seriousness of the accusation, possibility of tampering with evidence, risk of absconding, and the broader interests of justice."
+    ],
+    "reference_sources": ["article21_bail.txt"],
+    "category": "criminal_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is Article 21 linked to bail decisions?",
+    "ground_truth": "Courts connect bail to fairness, proportionality, and avoiding unnecessary pre-trial detention as part of personal liberty.",
+    "reference_contexts": [
+      "Indian courts repeatedly link bail decisions to fairness, proportionality, and the need to avoid unnecessary pre-trial detention."
+    ],
+    "reference_sources": ["article21_bail.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What factors matter when the court considers pre-arrest protection?",
+    "ground_truth": "Anticipatory bail depends on the gravity of the accusation, the applicant's conduct, the flight risk, witness influence, and whether custodial interrogation is really necessary.",
+    "reference_contexts": [
+      "The court ordinarily examines the gravity of the accusation, the applicant's conduct, the possibility of fleeing justice, the risk of influencing witnesses, and the need for custodial interrogation."
+    ],
+    "reference_sources": ["anticipatory_bail.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How is anticipatory bail usually balanced against investigation needs?",
+    "ground_truth": "It protects liberty before arrest but is discretionary and usually comes with conditions to secure cooperation with the investigation.",
+    "reference_contexts": [
+      "The remedy is discretionary and usually carries conditions designed to secure cooperation with the investigation without unnecessary detention."
+    ],
+    "reference_sources": ["anticipatory_bail.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is anticipatory bail described as pre-arrest protection?",
+    "ground_truth": "Because it is designed to protect personal liberty before arrest when accusation of a non-bailable offence makes arrest likely.",
+    "reference_contexts": [
+      "Anticipatory bail is pre-arrest protection intended to safeguard personal liberty when arrest appears likely on accusation of a non-bailable offence."
+    ],
+    "reference_sources": ["anticipatory_bail.txt"],
+    "category": "criminal_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Can police simply refuse to record a cognizable complaint at the desk?",
+    "ground_truth": "No. Information disclosing a cognizable offence should ordinarily be reduced to writing and registered as an FIR under Section 154.",
+    "reference_contexts": [
+      "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154."
+    ],
+    "reference_sources": ["criminal_procedure_fir.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the core rule when police receive information about a cognizable offence?",
+    "ground_truth": "The information should ordinarily be written down and registered as an FIR rather than being informally ignored.",
+    "reference_contexts": [
+      "Criminal procedure decisions explain that when information discloses a cognizable offence, it should ordinarily be reduced to writing and registered as a First Information Report under Section 154."
+    ],
+    "reference_sources": ["criminal_procedure_fir.txt"],
+    "category": "criminal_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is an FIR still legally relevant even though it is not substantive evidence?",
+    "ground_truth": "It remains relevant because it sets the criminal law in motion and may be used for corroboration or contradiction in the proper context.",
+    "reference_contexts": [
+      "A First Information Report is not substantive evidence by itself, but it is relevant for setting the criminal law in motion and for corroboration or contradiction in appropriate circumstances."
+    ],
+    "reference_sources": ["criminal_procedure_fir.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why are arrest memos and family intimation important in custody cases?",
+    "ground_truth": "They create transparency, reduce custodial abuse, and ensure deprivation of liberty is fair and reviewable.",
+    "reference_contexts": [
+      "D K Basu style arrest safeguards emphasize transparency and accountability in custody."
+    ],
+    "reference_sources": ["dk_basu_arrest_safeguards.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the main D K Basu style arrest safeguards?",
+    "ground_truth": "The officers should identify themselves, prepare an arrest memo, inform a friend or relative, record the place of detention, and allow medical examination at appropriate stages.",
+    "reference_contexts": [
+      "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages."
+    ],
+    "reference_sources": ["dk_basu_arrest_safeguards.txt"],
+    "category": "criminal_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is medical examination part of arrest safeguards?",
+    "ground_truth": "It helps document the detainee's condition and supports accountability against custodial abuse.",
+    "reference_contexts": [
+      "The arresting officers should identify themselves, prepare an arrest memo, inform a friend or relative of the arrested person, record the place of detention, and allow medical examination at appropriate stages."
+    ],
+    "reference_sources": ["dk_basu_arrest_safeguards.txt"],
+    "category": "criminal_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does 'hear the other side' require before blacklisting someone?",
+    "ground_truth": "The affected party should receive notice of the allegations and a meaningful opportunity to respond before adverse action such as blacklisting.",
+    "reference_contexts": [
+      "Before punitive administrative action such as blacklisting, cancellation, or debarment, the affected party should ordinarily know the allegations and be allowed to make a representation."
+    ],
+    "reference_sources": ["natural_justice_hearing.txt"],
+    "category": "administrative_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Does procedural fairness always require a full trial?",
+    "ground_truth": "No. It does not always require a full trial, but it does require notice and a meaningful opportunity of hearing.",
+    "reference_contexts": [
+      "Procedural fairness does not always demand a full trial, but it does require a meaningful opportunity of hearing."
+    ],
+    "reference_sources": ["natural_justice_hearing.txt"],
+    "category": "administrative_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is notice important in natural justice?",
+    "ground_truth": "Notice matters because the affected party must know the allegations before having a fair chance to respond.",
+    "reference_contexts": [
+      "Before punitive administrative action such as blacklisting, cancellation, or debarment, the affected party should ordinarily know the allegations and be allowed to make a representation."
+    ],
+    "reference_sources": ["natural_justice_hearing.txt"],
+    "category": "administrative_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why can't someone be a judge in their own cause?",
+    "ground_truth": "Because decision-makers must be impartial and free from bias, personal interest, or conflict of interest.",
+    "reference_contexts": [
+      "The nemo judex principle means that no person should be a judge in their own cause."
+    ],
+    "reference_sources": ["nemo_judex_bias.txt"],
+    "category": "administrative_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What problem does the nemo judex rule address?",
+    "ground_truth": "It addresses real likelihood of bias or conflict of interest and protects public confidence in adjudication.",
+    "reference_contexts": [
+      "The principle addresses bias, conflict of interest, and the need for public confidence in adjudication."
+    ],
+    "reference_sources": ["nemo_judex_bias.txt"],
+    "category": "administrative_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does public confidence matter in bias rules?",
+    "ground_truth": "Because adjudication must not only be fair but also appear impartial to those affected by the decision.",
+    "reference_contexts": [
+      "The principle addresses bias, conflict of interest, and the need for public confidence in adjudication."
+    ],
+    "reference_sources": ["nemo_judex_bias.txt"],
+    "category": "administrative_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How should courts read business contracts when wording is disputed?",
+    "ground_truth": "They generally begin with the plain meaning of the contract, read the document as a whole, and interpret it in light of commercial purpose and business efficacy.",
+    "reference_contexts": [
+      "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses. Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable."
+    ],
+    "reference_sources": ["contract_interpretation.txt"],
+    "category": "contract_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "When may commercial purpose matter in contract interpretation?",
+    "ground_truth": "Commercial purpose matters when it helps explain how the language should work in context without rewriting the bargain.",
+    "reference_contexts": [
+      "Courts often examine the intention of the parties, the surrounding commercial context, and whether a proposed interpretation would make any clause redundant or unworkable."
+    ],
+    "reference_sources": ["contract_interpretation.txt"],
+    "category": "contract_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why should a contract not be read clause by clause in isolation?",
+    "ground_truth": "Because the agreement should be read as a whole so that the interpretation remains commercially coherent and does not make clauses redundant.",
+    "reference_contexts": [
+      "Indian contract interpretation cases emphasize reading the agreement as a whole, giving effect to clear commercial language, and avoiding isolated interpretation of single clauses."
+    ],
+    "reference_sources": ["contract_interpretation.txt"],
+    "category": "contract_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When may a court choose damages instead of forcing performance of the contract?",
+    "ground_truth": "A court may refuse specific performance when damages are an adequate substitute, enforcement would be inequitable, or supervision would be impractical.",
+    "reference_contexts": [
+      "Specific performance may be refused if damages are adequate, enforcement is inequitable, or supervision is impractical."
+    ],
+    "reference_sources": ["specific_performance.txt"],
+    "category": "contract_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What must a claimant usually show to seek specific performance?",
+    "ground_truth": "The claimant usually needs to show readiness and willingness to perform their own obligations.",
+    "reference_contexts": [
+      "The claimant is generally expected to show readiness and willingness to perform their part of the bargain."
+    ],
+    "reference_sources": ["specific_performance.txt"],
+    "category": "contract_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is specific performance treated as discretionary relief?",
+    "ground_truth": "Because a court may decline it when enforcement would be inequitable or impractical even if breach is otherwise shown.",
+    "reference_contexts": [
+      "Specific performance may be refused if damages are adequate, enforcement is inequitable, or supervision is impractical."
+    ],
+    "reference_sources": ["specific_performance.txt"],
+    "category": "contract_law",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What three things guide a court on interim injunction?",
+    "ground_truth": "The court looks for a prima facie case, balance of convenience, and irreparable harm.",
+    "reference_contexts": [
+      "An interim or temporary injunction usually depends on three familiar considerations: the existence of a prima facie case, the balance of convenience, and the likelihood of irreparable harm if relief is refused."
+    ],
+    "reference_sources": ["temporary_injunction.txt"],
+    "category": "civil_procedure",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why do courts grant temporary injunctions before deciding the full merits?",
+    "ground_truth": "They do so to preserve the subject matter and prevent harm that later damages may not adequately repair.",
+    "reference_contexts": [
+      "The court does not finally decide the merits at this stage. Instead, it asks whether immediate protection is needed to preserve the subject matter and prevent harm that cannot be adequately repaired later by damages."
+    ],
+    "reference_sources": ["temporary_injunction.txt"],
+    "category": "civil_procedure",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why doesn't an injunction hearing finally decide the dispute?",
+    "ground_truth": "Because the court is only deciding whether interim protection is needed, not issuing a final merits determination.",
+    "reference_contexts": [
+      "The court does not finally decide the merits at this stage."
+    ],
+    "reference_sources": ["temporary_injunction.txt"],
+    "category": "civil_procedure",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does Article 21 protect in the constitutional sense?",
+    "ground_truth": "Article 21 protects life and personal liberty and requires fair, just, and reasonable procedure established by law.",
+    "reference_contexts": [
+      "Article 21 of the Constitution of India protects life and personal liberty except according to procedure established by law. Indian courts repeatedly link bail decisions to fairness, proportionality, and the need to avoid unnecessary pre-trial detention."
+    ],
+    "reference_sources": ["article21_bail.txt"],
+    "category": "constitutional_law",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does proportionality contribute to Article 21 style reasoning?",
+    "ground_truth": "It helps ensure restrictions on liberty or privacy are not excessive relative to the legal objective being pursued.",
+    "reference_contexts": [
+      "Indian courts repeatedly link bail decisions to fairness, proportionality, and the need to avoid unnecessary pre-trial detention.",
+      "Any invasion of privacy should pursue a legitimate State aim, be backed by law, and satisfy proportionality."
+    ],
+    "reference_sources": ["article21_bail.txt", "article21_privacy.txt"],
+    "category": "constitutional_law",
+    "difficulty": "medium"
+  }
+]

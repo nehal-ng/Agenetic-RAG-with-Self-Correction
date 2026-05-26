@@ -1,0 +1,36 @@
+services:
+  chromadb:
+    image: chromadb/chroma:0.5.5
+    container_name: agentic-rag-chromadb
+    ports:
+      - "8001:8000"
+    volumes:
+      - ../data/indexes/chroma:/chroma/chroma
+
+  api:
+    container_name: agentic-rag-api
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+    environment:
+      CHROMA_HOST: chromadb
+      CHROMA_PORT: 8000
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      - ../data:/app/data
+    depends_on:
+      - chromadb
+
+  frontend:
+    container_name: agentic-rag-frontend
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api

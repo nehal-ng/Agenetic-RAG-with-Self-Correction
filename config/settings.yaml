@@ -1,0 +1,33 @@
+llm:
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 1024
+
+embedding:
+  model: "text-embedding-3-small"
+  chunk_size: 512
+  chunk_overlap: 64
+  semantic_similarity_threshold: 0.75
+
+retrieval:
+  top_k: 5
+  hybrid_alpha: 0.5
+  rrf_k: 60
+
+graders:
+  relevance_threshold: 0.55
+  hallucination_threshold: 0.8
+  answer_quality_threshold: 0.65
+
+agent:
+  max_retries: 3
+  low_confidence_message: "I could not find a reliable answer for this query after multiple attempts."
+
+paths:
+  chroma_dir: "data/indexes/chroma"
+  bm25_dir: "data/indexes/bm25"
+  metrics_file: "data/indexes/metrics.json"
+  eval_dataset: "evaluation/results/eval_dataset.json"
+
+monitoring:
+  enable_langsmith: false
